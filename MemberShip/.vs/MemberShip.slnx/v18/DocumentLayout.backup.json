@@ -1,0 +1,632 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\controllers\\membershipscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\controllers\\membershipscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\membershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\membershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\membershipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\membershipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\imembershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\imembershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\memberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\memberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\imembershipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\imembershipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\controllers\\planscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\controllers\\planscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\models\\subscribeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\models\\subscribeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\models\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\models\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\services\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\services\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|c:\\users\\amr.kelhennawi\\desktop\\programming\\.net\\membership\\membership\\membership.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{05578054-E0A3-4372-B31C-F73C5DF554F1}|MemberShip\\MemberShip.csproj|solutionrelative:membership\\membership.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMembershipRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IMembershipRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\IMembershipRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IMembershipRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\IMembershipRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:13:45.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MembershipRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\MembershipRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\MembershipRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\MembershipRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\MembershipRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:06:46.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMemberRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IMemberRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\IMemberRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IMemberRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\IMemberRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:12:53.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MembershipService.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\MembershipService.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\MembershipService.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\MembershipService.cs",
+              "RelativeToolTip": "MemberShip\\Services\\MembershipService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:19:00.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MembershipsController.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\MembershipsController.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Controllers\\MembershipsController.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\MembershipsController.cs",
+              "RelativeToolTip": "MemberShip\\Controllers\\MembershipsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:10:01.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MemberRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\MemberRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\MemberRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\MemberRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\MemberRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:13:49.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\PlanRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\PlanRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\PlanRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\PlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:06:43.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:12:45.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IMembershipService.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\IMembershipService.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\IMembershipService.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\IMembershipService.cs",
+              "RelativeToolTip": "MemberShip\\Services\\IMembershipService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:21:27.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlanService.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\PlanService.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\PlanService.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\PlanService.cs",
+              "RelativeToolTip": "MemberShip\\Services\\PlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:19:03.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPlanService.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\IPlanService.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\IPlanService.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\IPlanService.cs",
+              "RelativeToolTip": "MemberShip\\Services\\IPlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:20:42.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlansController.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\PlansController.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Controllers\\PlansController.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\PlansController.cs",
+              "RelativeToolTip": "MemberShip\\Controllers\\PlansController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:20:14.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceResult.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\ServiceResult.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\ServiceResult.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\ServiceResult.cs",
+              "RelativeToolTip": "MemberShip\\Services\\ServiceResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:47:49.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Controllers\\MembersController.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "MemberShip\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:35:37.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MemberShip\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:35:36.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SubscribeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\SubscribeViewModel.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Models\\SubscribeViewModel.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\SubscribeViewModel.cs",
+              "RelativeToolTip": "MemberShip\\Models\\SubscribeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:43:07.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Program.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Program.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Program.cs",
+              "RelativeToolTip": "MemberShip\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:58:15.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\appsettings.json",
+              "RelativeDocumentMoniker": "MemberShip\\appsettings.json",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\appsettings.json",
+              "RelativeToolTip": "MemberShip\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-08T17:57:56.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Membership.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\Membership.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Models\\Membership.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\Membership.cs",
+              "RelativeToolTip": "MemberShip\\Models\\Membership.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwC4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:48:06.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\Plan.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Models\\Plan.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\Plan.cs",
+              "RelativeToolTip": "MemberShip\\Models\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:48:13.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\MemberService.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\MemberService.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\MemberService.cs",
+              "RelativeToolTip": "MemberShip\\Services\\MemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:17:24.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\IMemberService.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Services\\IMemberService.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Services\\IMemberService.cs",
+              "RelativeToolTip": "MemberShip\\Services\\IMemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:17:17.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\Member.cs",
+              "RelativeToolTip": "MemberShip\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:47:38.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MemberShip\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:16:58.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MemberShip\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:50:12.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IPlanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IPlanRepository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\IPlanRepository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\IPlanRepository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\IPlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:15:38.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "MemberShip\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Repositories\\Repository.cs",
+              "RelativeToolTip": "MemberShip\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:06:37.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MemberShip\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MemberShip\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:11:32.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MemberShip\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MemberShip\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:11:29.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "MemberShip\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "MemberShip\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:11:14.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MemberShip\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MemberShip\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:11:03.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "MemberShip\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "MemberShip\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:09:09.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MemberShip\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MemberShip\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:09:07.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MemberShip",
+              "DocumentMoniker": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\MemberShip.csproj",
+              "RelativeDocumentMoniker": "MemberShip\\MemberShip.csproj",
+              "ToolTip": "C:\\Users\\amr.kelhennawi\\Desktop\\Programming\\.Net\\MemberShip\\MemberShip\\MemberShip.csproj",
+              "RelativeToolTip": "MemberShip\\MemberShip.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T17:45:28.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
